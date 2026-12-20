@@ -1,0 +1,4 @@
+interface:
+  display_name: "Obsidian 笔记整理"
+  short_description: "转md 转换上一条回答，整理md 汇总当前讨论，存md 生成笔记文件"
+  default_prompt: "用 $obsidian-notes 把当前讨论整理成可直接复制到 Obsidian 的 Markdown 笔记。"
